@@ -42,10 +42,10 @@ Output Writer attributes
 
 * *resultTags* (Optional) - An array of JMX attributes to write as tags. All attributes listed below are written as tags by default so this property should only be used in the case where less attributes are required:
 
- * typeName
- * objDomain
- * className
- * attributeName
+   * typeName
+   * objDomain
+   * className
+   * attributeName
 
 * *retentionPolicy* (Optional) - The [retention policy](https://influxdb.com/docs/v0.9/concepts/key_concepts.html#retention-policy") to use for the data written to the measurement. The "default" retention policy is automatically applied by this writer which ensures infinite duration and a replication factor set to the number of nodes in the cluster.
 
