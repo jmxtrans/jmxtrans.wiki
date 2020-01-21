@@ -137,4 +137,4 @@ Variables should be provided via -D for example via JMXTRANS_OPTS in jmxtrans.co
 JMXTRANS_OPTS="-Dmyserverport=1099 -Dmyserverhost=w2 -Dmygraphiteport=2003 -Dmygraphitehost=192.168.192.133"
 ```
 
-[Download]: http://central.maven.org/maven2/org/jmxtrans/jmxtrans/
+[Download]: https://repo1.maven.org/maven2/org/jmxtrans/jmxtrans
