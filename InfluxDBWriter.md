@@ -51,10 +51,10 @@ Output Writer attributes
 
 * *writeConsistency* (Optional) The consistency setting to use when writing to the database. The default setting of "ALL" is automatically applied by this writer: Allowed values are:
 
- * ALL = Write succeeds only if write reached all cluster members.
- * ANY = Write succeeds if write reached any cluster members.
- * ONE = Write succeeds if write reached at least one cluster members.
- * QUORUM = Write succeeds only if write reached a quorum of cluster
+   * ALL = Write succeeds only if write reached all cluster members.
+   * ANY = Write succeeds if write reached any cluster members.
+   * ONE = Write succeeds if write reached at least one cluster members.
+   * QUORUM = Write succeeds only if write reached a quorum of cluster
 
 Note: Clustering is still under development for InfluxDB but these are write settings that are provided by the Influx DB [Java Client](https://github.com/influxdb/influxdb-java) the source can be found [here](https://github.com/influxdb/influxdb-java/blob/ee202ea5a55c1073d84e5eaf00c672076f204f65/src/main/java/org/influxdb/InfluxDB.java)
 
