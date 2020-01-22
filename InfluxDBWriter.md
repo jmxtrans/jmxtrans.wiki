@@ -48,7 +48,7 @@ Output Writer attributes
    * objDomain
    * className
    * attributeName
-* *typeNames*- List of additional Type names to include in name/tags
+* *typeNames* (Optional) - List of additional Type names to include in name/tags
 * *typeNamesAsTags* (Optional) - should the type names become tags in influxDB
     * true - write the [resultTags] and the [typeNames] as tags to influxDB
     * false (Default) - does not create tags in influxDB, instead concatenates the typeNames as the measurement Name
