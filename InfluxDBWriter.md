@@ -39,8 +39,8 @@ Output Writer attributes
 * *username* - The username for InfluxDB
 * *password* - The password for InfluxDB
 * *database* - The name of the InfluxDB database to write the measurements to (The database is created if it    does not exist)
-* *createDatabase* - should the database be created or is it already present
-    * true - the database will be created but the user will need admin privileges (GRANT ALL)
+* *createDatabase* (Optional) - should the database be created or is it already present
+    * true (Default) - the database will be created but the user will need admin privileges (GRANT ALL)
     * false - the database is expected to exist, the user will only need WRITE privileges
 * *resultTags* (Optional) - An array of JMX attributes to write as tags. All attributes listed below are written as tags by default so this property should only be used in the case where less attributes are required:
 
@@ -48,6 +48,10 @@ Output Writer attributes
    * objDomain
    * className
    * attributeName
+* *typeNames*- List of additional Type names to include in name/tags
+* *typeNamesAsTags* (Optional) - should the type names become tags in influxDB
+    * true - write the [resultTags] and the [typeNames] as tags to influxDB
+    * false (Default) - does not create tags in influxDB, instead concatenates the typeNames as the measurement Name
 
 * *retentionPolicy* (Optional) - The [retention policy](https://influxdb.com/docs/v0.9/concepts/key_concepts.html#retention-policy") to use for the data written to the measurement. The "default" retention policy is automatically applied by this writer which ensures infinite duration and a replication factor set to the number of nodes in the cluster.
 
